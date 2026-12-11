@@ -8,12 +8,21 @@ B.Tech in Computer Science · Arni University · Expected 2027 · Himachal Prade
 
 ## Featured projects
 
-| Focus | Project | What I built |
-| --- | --- | --- |
-| SOC / SIEM | [CyberDefense XDR](https://github.com/sam29sahil/CyberDefense-XDR) | A Flask and PostgreSQL platform that brings together log ingestion, Suricata alerts, packet analysis, and risk scoring. |
-| Vulnerability assessment | [CloudShield Enterprise](https://github.com/sam29sahil/CloudShield-Enterprise) | A Flask dashboard for recording web and Azure security findings, scoring severity, and generating PDF reports. |
-| Cloud security | [SecureCloud IaC](https://github.com/sam29sahil/SecureCloud-IaC) | Terraform for a private AWS EC2 environment, with automated checks for storage encryption, IMDSv2, and network configuration. See the [GitHub Actions runs](https://github.com/sam29sahil/SecureCloud-IaC/actions). |
-| DevSecOps | [DevSecOps Platform](https://github.com/sam29sahil/DevSecOps-Platform) | A CI/CD platform that checks dependencies, secrets, source code, and container images before Azure deployment. |
+### [CyberDefense XDR](https://github.com/sam29sahil/CyberDefense-XDR)
+
+**SOC / SIEM** · A Flask and PostgreSQL platform that brings together log ingestion, Suricata alerts, packet analysis, and risk scoring.
+
+### [CloudShield Enterprise](https://github.com/sam29sahil/CloudShield-Enterprise)
+
+**Vulnerability assessment** · A Flask dashboard for recording web and Azure security findings, scoring severity, and generating PDF reports.
+
+### [SecureCloud IaC](https://github.com/sam29sahil/SecureCloud-IaC)
+
+**Cloud security** · Terraform for a private AWS EC2 environment, with automated checks for storage encryption, IMDSv2, and network configuration. See the [GitHub Actions runs](https://github.com/sam29sahil/SecureCloud-IaC/actions).
+
+### [DevSecOps Platform](https://github.com/sam29sahil/DevSecOps-Platform)
+
+**DevSecOps** · A CI/CD platform that checks dependencies, secrets, source code, and container images before Azure deployment.
 
 ## Tools used in these projects
 
